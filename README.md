@@ -1,68 +1,60 @@
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=500&color=00E676&center=true&vCenter=true&width=435&lines=Hi+%F0%9F%91%8B%2C+I'm+Ri_Lock;Aspiring+Software+Engineer;Building+cool+things" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=700&size=26&duration=3000&pause=1000&color=2563EB&center=true&vCenter=true&width=550&lines=Hi+%F0%9F%91%8B+I'm+Rishav+Bhardwaj;Technical+Product+Manager+(TPM);AI+Product+%26+Solutions+Lead;Founder+%40+Webbree+IT+Solutions" alt="Typing SVG" />
+  
+  <p align="center">
+    <strong>Bridging Commercial Strategy, AI-Native Systems & 0-to-1 Product Delivery</strong>
+  </p>
+  
+  <p align="center">
+    <a href="https://www.webbree.com"><img src="https://img.shields.io/badge/Agency-webbree.com-0f172a?style=flat-square&logo=google-chrome&logoColor=white" /></a>
+    <a href="mailto:info@webbree.com"><img src="https://img.shields.io/badge/Email-info%40webbree.com-blue?style=flat-square&logo=gmail&logoColor=white" /></a>
+    <img src="https://img.shields.io/badge/Location-Bangalore%2C%20India-blueviolet?style=flat-square" />
+    <img src="https://img.shields.io/badge/MBA-IT%20%26%20Data%20Science-orange?style=flat-square" />
+  </p>
 </div>
 
 <br>
 
-<p align="center">
+### 👨‍💻 About Me
+Results-driven **Technical Product Manager (TPM)** and **Technical Founder** with 5+ years of experience directing 0-to-1 product development, cloud architecture, and rapid deployment across mobile apps (iOS & Android), modern web platforms, and AI-native SaaS products. Founder of **Webbree IT Solutions**, taking ideas from customer discovery to App Store / Play Store release and monetization.
+
+- 🎓 **Education**: MBA in IT & Data Science (In Progress) &bull; B.Com (Professional), Lovely Professional University
+- 📜 **Certifications**: Google Data Analytics Professional Specialization &bull; LearnTube Performance Marketing
+- 🧠 **Focus**: AI Agentic Workflows (Model Context Protocol / MCP), On-Device Biometric ML, Supabase Cloud Backends, Stripe Monetization
+
+---
+
+### 🛠 Core Competencies & Tech Stack
+
+<p align="left">
+  <img src="https://img.shields.io/badge/Model%20Context%20Protocol-MCP%20SDK-black?style=for-the-badge&logo=anthropic&logoColor=white" />
   <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" />
   <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black" />
-  <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" />
+  <img src="https://img.shields.io/badge/Next.js%2016-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" />
+  <img src="https://img.shields.io/badge/React%2019-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
   <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white" />
-  <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" />
-  <img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white" />
+  <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" />
+  <img src="https://img.shields.io/badge/TensorFlow%20Lite-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" />
+  <img src="https://img.shields.io/badge/Stripe-635BFF?style=for-the-badge&logo=stripe&logoColor=white" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
 </p>
 
 ---
 
-<h2 align="center">ðŸ“Œ Pinned Projects</h2>
+### 🚀 Flagship Production Systems & Showcases
 
+| Repository | Focus & Domain | Key Technologies |
+| :--- | :--- | :--- |
+| **[viewsmo-mcp-server](https://github.com/worccoinfo-commits/viewsmo-mcp-server)** | Agentic AI & YouTube Video Analytics | Model Context Protocol (MCP SDK), Node.js, Claude Desktop integration |
+| **[tatch-mobile-architecture](https://github.com/worccoinfo-commits/tatch-mobile-architecture)** | Mobile Biometric Anti-Fraud & Social Platform | Flutter, Google ML Kit Face Detection, TensorFlow Lite on-device ML |
+| **[vizillo-ai-threat-defense](https://github.com/worccoinfo-commits/vizillo-ai-threat-defense)** | Mobile Cybersecurity & Threat Heuristics | Android Kotlin, Jetpack Compose, Runtime Permission Auditing |
+| **[customer-churn-predictor](https://github.com/worccoinfo-commits/customer-churn-predictor)** | MBA Data Science & Retention Modeling | Python, XGBoost, Scikit-Learn, Churn Risk Economics |
+| **[sales-dashboard](https://github.com/worccoinfo-commits/sales-dashboard)** | Interactive Business Intelligence & KPI Analytics | Streamlit, Plotly, Revenue Trends & Cohort Analysis |
+
+---
+
+### 📊 GitHub Activity
 <p align="center">
-  <a href="https://github.com/worccoinfo-commits/shield-blocker">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=worccoinfo-commits&repo=shield-blocker&theme=dark&bg_color=0d1117&border_color=30363d&title_color=00e676&icon_color=00e676" />
-  </a>
-  <a href="https://github.com/worccoinfo-commits/browsermate">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=worccoinfo-commits&repo=browsermate&theme=dark&bg_color=0d1117&border_color=30363d&title_color=00e676&icon_color=00e676" />
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/worccoinfo-commits/iptv-player">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=worccoinfo-commits&repo=iptv-player&theme=dark&bg_color=0d1117&border_color=30363d&title_color=00e676&icon_color=00e676" />
-  </a>
-  <a href="https://github.com/worccoinfo-commits/kaliNethunter-In-Termux">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=worccoinfo-commits&repo=kaliNethunter-In-Termux&theme=dark&bg_color=0d1117&border_color=30363d&title_color=00e676&icon_color=00e676" />
-  </a>
-</p>
-
-<br>
-
-<h2 align="center">ðŸ“Š GitHub Stats</h2>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=worccoinfo-commits&show_icons=true&theme=dark&bg_color=0d1117&border_color=30363d&title_color=00e676&icon_color=00e676&hide_border=false" height="180" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=worccoinfo-commits&layout=compact&theme=dark&bg_color=0d1117&border_color=30363d&title_color=00e676&hide_border=false" height="180" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=worccoinfo-commits&theme=dark&background=0d1117&border=30363d&stroke=00e676&ring=00e676&fire=ffb300&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=00e676&sideLabels=888888" />
-</p>
-
-<br>
-
-<h2 align="center">ðŸŒ± Currently Working On</h2>
-
-<p align="center">
-  ðŸ›¡ <b>Shield Blocker</b> â€” Ad blocker extension (Chrome Web Store)<br>
-  ðŸŒ <b>BrowseMate</b> â€” AI browser agent<br>
-  ðŸ“º <b>IPTV Player</b> â€” Windows M3U playlist player
-</p>
-
-<br>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=worccoinfo-commits&color=00e676&style=flat-square" />
+  <img src="https://github-readme-stats.vercel.app/api?username=worccoinfo-commits&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=worccoinfo-commits&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
 </p>
