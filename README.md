@@ -26,11 +26,9 @@ Technical Product Manager (TPM) & AI Solutions Leader with a track record of con
 
 | Repository | Focus & Architecture | Key Capabilities |
 | :--- | :--- | :--- |
+| **[claude-video-research-skill](https://github.com/worccoinfo-commits/claude-video-research-skill)** | **Claude Code Skill & AI Video** | Zero-API data research pipeline, CLI anti-hallucination fact-check gate, timed scripts, storyboard.json, and Remotion/Manim chart-data.json. |
+| **[youtube-outlier-research-mcp](https://github.com/worccoinfo-commits/youtube-outlier-research-mcp)** | **Model Context Protocol (MCP)** | Zero-dependency MCP server for YouTube outlier detection (iews / median), cross-channel niche benchmarking, and title hook scoring. |
 | **[ai-product-management-playbook](https://github.com/worccoinfo-commits/ai-product-management-playbook)** | **Product Leadership & PRDs** | FAANG-grade PRDs (Anti-Fraud Biometrics, MCP Server, Threat Defense), RICE prioritization, and 0-to-1 AI prototyping frameworks. |
-| **[viewsmo-mcp-server](https://github.com/worccoinfo-commits/viewsmo-mcp-server)** | **Model Context Protocol (MCP)** | Autonomous AI creator intelligence server connecting LLMs to live YouTube analytics, retention drop-off detection, and thumbnail audits. |
-| **[tcfbuddy-ai-speech-evaluator](https://github.com/worccoinfo-commits/tcfbuddy-ai-speech-evaluator)** | **Multimodal Voice AI** | Real-time browser audio capture streaming, chunking pipeline, and CEFR-standard algorithmic fluency & phonetics evaluation engine. |
-| **[tatch-mobile-architecture](https://github.com/worccoinfo-commits/tatch-mobile-architecture)** | **Edge AI & Mobile Biometrics** | Flutter + Google ML Kit + TensorFlow Lite on-device face liveness detection and anti-spoofing verification engine. |
-| **[vizillo-ai-threat-defense](https://github.com/worccoinfo-commits/vizillo-ai-threat-defense)** | **Mobile Security & Risk Scoring** | Android Kotlin Jetpack Compose runtime threat defense, dangerous permission auditing, and scam heuristic analyzer. |
 | **[leadsynth-b2b-pipeline](https://github.com/worccoinfo-commits/leadsynth-b2b-pipeline)** | **Growth & High-Scale Ingestion** | High-throughput headless browser extraction worker, automated company normalization, and CRM enrichment pipeline. |
 
 ---
